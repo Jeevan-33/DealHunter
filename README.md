@@ -1,225 +1,377 @@
-# DealHunter
+# 🕵️ DealHunter — Your Autonomous AI Shopping Intelligence Agent
 
-A multi-agent shopping intelligence platform. Describe what you need in plain language; a LangGraph pipeline plans the research, gathers listings, compares them, checks the evidence, applies your preferences and returns a verified, explainable recommendation. It then tracks prices and alerts you.
+\<p align="center">   \<b>Don't just search for products. Let AI hunt for the best deal.\</b> \</p>
 
-It runs fully offline in **demo mode** with clearly labelled fictional data. No API keys are needed.
+\<p align="center">   An Agentic AI-powered shopping intelligence platform that researches products, compares specifications, analyzes review evidence, evaluates seller reliability, and helps users make smarter purchasing decisions. \</p>
 
-## Features
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Project-Agentic%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Project-Agentic%20AI-8A2BE2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/License-TBD-lightgrey?style=for-the-badge](https://img.shields.io/badge/License-TBD-lightgrey?style=for-the-badge)" />
+\</p>
 
-- Natural-language requests parsed into budget, mandatory and preferred specifications, editable before research
-- Live agent progress from real execution events (Server-Sent Events)
-- Provider adapters, specification normalisation and duplicate merging
-- Hard requirements enforced separately from scoring; unverified specs never count as met
-- Deterministic 0–100 deal score with component breakdown and confidence
-- "Why A over B" head-to-head, excluded products with reasons, and stretch options
-- Side-by-side comparison of up to four products
-- Review themes, trust indicators, price history, watchlist, target and percentage-drop alerts
-- Explicit, editable and deletable preferences
-- JWT auth, per-user data isolation, rate limiting
+---
 
-## Architecture
+## ⚡ What is DealHunter?
 
-```mermaid
-flowchart LR
-  UI[React + Vite] -->|REST + SSE| API[FastAPI]
-  API --> WF[LangGraph workflow]
-  API --> DB[(SQLite / PostgreSQL)]
-  WF --> DB
-  WF --> P{{Providers: demo, SerpApi, partner feed}}
-  WF -. optional .-> LLM[Ollama]
-  SCH[APScheduler] --> P
-  SCH --> DB
-```
+Online shopping often means opening multiple websites, comparing dozens of products, checking reviews, tracking prices, and trying to figure out which option is actually worth buying.
 
-## Multi-agent workflow
+**DealHunter aims to automate that entire decision-making process.**
+
+Instead of simply returning a list of products, DealHunter uses a coordinated AI workflow to understand what you need, research available options, compare evidence, and explain which products best match your requirements.
+
+### 🎯 Example
+
+You ask:
+
+> Find me a laptop under ₹75,000 for AI/ML development, coding, and gaming. I need at least 16GB RAM, a dedicated GPU, good battery life, and upgradeable memory.
+
+DealHunter aims to:
+
+1. 🧠 Understand your requirements and constraints.
+2. 🔍 Research products from supported sources.
+3. ⚖️ Compare specifications and available listings.
+4. ⭐ Analyze available review evidence.
+5. 🛡️ Evaluate seller and source reliability.
+6. 🏆 Rank suitable products using transparent scoring.
+7. 📊 Explain the advantages and disadvantages of each recommendation.
+8. 🔔 Help track prices and target-price alerts.
+
+**The goal: Less searching. Better decisions. Smarter shopping.**
+
+---
+
+## 🧠 Why Agentic AI?
+
+A traditional shopping application mainly retrieves and displays products.
+
+DealHunter is designed around a more intelligent workflow:
+
+**Understand → Plan → Research → Compare → Verify → Decide**
+
+It uses specialized AI workflow components that cooperate to complete a user's shopping objective.
+
+### 🤖 Multi-Agent Architecture
+
+| Agent / Component             | Responsibility                                                         |
+| ----------------------------- | ---------------------------------------------------------------------- |
+| 🧠 Planner Agent              | Understands user intent and extracts shopping requirements.            |
+| 🔎 Product Research Agent     | Searches supported providers and collects product listings.            |
+| ⚖️ Comparison Agent           | Compares specifications, prices, and product features.                 |
+| ⭐ Review Intelligence Agent   | Analyzes available review evidence and sentiment.                      |
+| 🛡️ Trust & Reliability Agent | Evaluates seller/source evidence and data freshness.                   |
+| 👤 User Preference Agent      | Uses explicit user preferences to personalize recommendations.         |
+| 🏆 Decision Agent             | Applies constraints and transparent scoring to rank suitable products. |
+
+### 🔄 How the workflow operates
 
 ```mermaid
 flowchart TD
-  S([START]) --> A[1 Planner]
-  A -->|needs clarification| Z[Save results]
-  A --> B[2 Product research]
-  B -->|nothing found / failed| Z
-  B --> N[Normalise and de-duplicate]
-  N --> C[3 Comparison: constraints and specs]
-  C --> D[4 Review intelligence]
-  D --> E[5 Trust and reliability]
-  E --> F[6 User preferences]
-  F --> G[7 Decision and verification]
-  G --> Z
-  Z --> X([END])
+    A["User Shopping Request"] --> B["Planner Agent"]
+    B --> C["Product Research Agent"]
+    C --> D["Product Comparison Agent"]
+    D --> E["Review Intelligence Agent"]
+    E --> F["Trust & Reliability Agent"]
+    F --> G["Decision & Verification"]
+    G --> H["Ranked Recommendations"]
+    H --> I["Price Tracking & Alerts"]
 ```
 
-| Agent | File | Input → verifiable output |
-|---|---|---|
-| Planner | `agents/planner.py` | query → `ResearchPlan` (Pydantic) |
-| Research | `agents/researcher.py` | requirements → raw listings; bounded retries |
-| Comparison | `agents/comparator.py` | specs → pass/fail/unverified checks, pros, cons |
-| Review | `agents/review_agent.py` | review text → themes, sufficiency flag |
-| Trust | `agents/trust_agent.py` | listing → indicators, missing data, warnings |
-| Preference | `agents/preference_agent.py` | saved preferences → preference score |
-| Decision | `agents/decision_agent.py` | all of the above → ranked, re-verified, explained |
+The workflow is coordinated using **LangGraph**, allowing components to share state, follow conditional paths, and handle failures.
 
-**Where the LLM is used.** Only to (1) fill in use cases and suggest a category when the rules cannot find one (you are asked to confirm it), and (2) write an optional plain-language summary, which is discarded if it contains a number not present in the facts. Requirements, filtering, scoring and ranking are plain Python. The agents are pipeline stages with distinct responsibilities, not independent chatbots. Without Ollama everything still works.
+---
 
-### Deal score
+## 🛠️ Technology Stack
 
-| Component | Base weight | Basis |
-|---|---|---|
-| Specification match | 35% | category-specific spec tiers + preferred specs |
-| Value for money | 25% | performance per rupee vs the category median, plus budget headroom |
-| Preference match | 15% | explicit preferences and feedback |
-| Review evidence | 15% | rating adjusted for sample size, minus recurring reliability complaints |
-| Seller/source reliability | 10% | warranty, freshness, completeness, consistency |
+| Layer               | Technologies            |
+| ------------------- | ----------------------- |
+| Frontend            | React, TypeScript, Vite |
+| UI                  | Tailwind CSS, shadcn/ui |
+| Backend             | Python, FastAPI         |
+| AI Models           | Ollama, Qwen            |
+| Agent Orchestration | LangGraph               |
+| AI Integrations     | LangChain (optional)    |
+| Database            | PostgreSQL              |
+| ORM & Migrations    | SQLAlchemy, Alembic     |
+| Background Jobs     | APScheduler             |
+| Testing             | Pytest, HTTPX, Vitest   |
 
-- Missing evidence scores 35 (below average) and lowers confidence.
-- If no preference applies to any product, that weight is shared among the others.
-- Price / performance / reliability sliders (0–3×) re-weight the components.
-- Tune tiers and weights in `backend/app/scoring/config.py`. CPU/GPU tiers are rough estimates, not benchmarks.
+---
 
-## Tech stack
+## ✨ Planned Features
 
-**Backend:** Python 3.12, FastAPI, Pydantic, SQLAlchemy, Alembic, APScheduler, LangGraph, langchain-ollama, bcrypt, PyJWT.
-**Frontend:** React 19, TypeScript, Vite, Tailwind CSS 4, TanStack Query, React Router, Recharts, Lucide. Accessible components are written in-house on native elements instead of shadcn/ui.
-**Data:** SQLite by default, PostgreSQL optional; Redis optional.
+- [x] Project architecture and security planning
+- [x] Natural-language shopping requirement extraction
+- [x] Multi-agent shopping research workflow
+- [x] Product search through supported providers
+- [x] Product comparison and specification matching
+- [x] Evidence-based review intelligence
+- [x] Seller/source reliability assessment
+- [x] Transparent product recommendation scoring
+- [x] Personalized shopping preferences
+- [x] Product watchlist
+- [x] Price history and target-price alerts
+- [x] Interactive shopping dashboard
+- [x] Authentication and user-specific data isolation
+- [ ] Automated tests and deployment
 
-## Folder structure
+*Feature checkboxes represent project progress and will be updated as implementation is completed.*
 
-```
-dealhunter/
+---
+
+## 🏆 Intelligent Product Ranking
+
+DealHunter is designed to use a transparent scoring system rather than relying entirely on an LLM's opinion.
+
+Proposed scoring weights:
+
+| Evaluation Factor           | Weight |
+| --------------------------- | -----: |
+| Specification Match         |    35% |
+| Value for Money             |    25% |
+| User Preference Match       |    15% |
+| Review Evidence             |    15% |
+| Seller / Source Reliability |    10% |
+
+Hard requirements, such as maximum budget or minimum RAM, are checked separately.
+
+Missing information is treated as uncertainty rather than automatically receiving a perfect score.
+
+**Important design principle:** Deterministic Python logic handles calculations and ranking. LLMs help interpret requirements and explain results.
+
+---
+
+## 🔐 Security & Reliability
+
+DealHunter is being designed with security and trustworthy recommendations in mind.
+
+- Secure authentication and password hashing.
+- User-specific data isolation.
+- Environment-based secret management.
+- Input validation and API protection.
+- Source attribution and timestamps for product data.
+- Explicit separation of demo data and live provider data.
+- No fabricated product prices, ratings, or reviews.
+- No bypassing CAPTCHA, login restrictions, or anti-bot protections.
+
+---
+
+## 🏗️ Project Architecture
+
+```text
+DealHunter/
+│
 ├── backend/
-│   ├── app/            agents/ workflows/ providers/ scoring/ services/ api/ models/ schemas/ scheduler/ utils/
-│   ├── alembic/        migrations
+│   ├── app/
+│   │   ├── api/
+│   │   ├── agents/
+│   │   ├── workflows/
+│   │   ├── services/
+│   │   ├── providers/
+│   │   ├── models/
+│   │   ├── schemas/
+│   │   ├── core/
+│   │   └── main.py
 │   ├── tests/
-│   ├── requirements.txt
-│   └── .env.example
-├── frontend/src/       pages/ components/ layouts/ hooks/ context/ services/ types/ utils/ test/
-├── data/               demo dataset and its generator
-├── docs/               PROVIDERS.md
-└── docker-compose.yml
+│   └── requirements.txt
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── hooks/
+│   │   ├── services/
+│   │   └── App.tsx
+│   └── package.json
+│
+├── docs/
+│   ├── architecture/
+│   └── security/
+│
+├── .gitignore
+├── .env.example
+└── README.md
 ```
 
-## Prerequisites
+*The structure above represents the intended architecture and may evolve during development.*
 
-- Windows 10/11, PowerShell
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
 - Python 3.12+
-- Node.js 22+
-- Optional: [Ollama](https://ollama.com), Docker Desktop (for PostgreSQL/Redis)
+- Node.js 20+
+- PostgreSQL
+- Git
+- Ollama
 
-## Run it (demo mode)
+### 1. Clone the repository
 
-### Terminal 1: backend
-
-```powershell
-cd dealhunter\backend
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-Copy-Item .env.example .env
-# Set a random JWT secret in .env
-$secret = python -c "import secrets;print(secrets.token_urlsafe(48))"
-(Get-Content .env) -replace '^JWT_SECRET=.*', "JWT_SECRET=$secret" | Set-Content .env -Encoding ascii
-alembic upgrade head
-uvicorn app.main:app --port 8000
+```bash
+git clone https://github.com/Jeevan-33/DealHunter.git
+cd DealHunter
 ```
 
-If activation is blocked, run `Set-ExecutionPolicy -Scope Process RemoteSigned` first. Skip `Copy-Item` if you already have a `.env`.
+### 2. Set up the Python environment
 
-### Terminal 2: frontend
+```bash
+cd backend
+
+python -m venv .venv
+```
+
+Activate it on Windows:
 
 ```powershell
-cd dealhunter\frontend
+.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Set up Ollama
+
+Install Ollama from:
+
+[https://ollama.com/](https://ollama.com/)
+
+Download a supported model:
+
+```bash
+ollama pull qwen2.5:7b
+```
+
+Start the Ollama service:
+
+```bash
+ollama serve
+```
+
+Model selection depends on available system resources.
+
+### 4. Configure environment variables
+
+Create your local `.env` file using `.env.example` as a reference.
+
+Never publish credentials or API keys.
+
+### 5. Run the backend
+
+```bash
+uvicorn app.main:app --reload
+```
+
+Backend API:
+
+```text
+http://localhost:8000
+```
+
+Interactive API documentation:
+
+```text
+http://localhost:8000/docs
+```
+
+### 6. Run the frontend
+
+Open another terminal:
+
+```bash
+cd frontend
 npm install
 npm run dev
 ```
 
-Open <http://localhost:5173>, register (password: 8+ characters with a letter and a number) and press one of the example requests.
+Frontend:
 
-### Five-minute demo script
-
-1. **Search** → pick the laptop example → *Analyse request* → show the extracted requirements → *Start research*.
-2. Watch the agents, then read **Why this is the recommendation**, the head-to-head and **Excluded products**.
-3. Select two cards → **Compare**.
-4. Open the top product → price history, review analysis, trust evidence → *Watch*.
-5. In **Watchlist** set a target just below the current price → back on the product press **Simulate 10% price drop** → the bell shows a `[DEMO]` alert.
-6. In **Settings** add a preferred brand and run the search again; the preference component now counts.
-
-## Environment setup
-
-`backend/.env.example` lists every variable with comments. `frontend/.env.example` has the only frontend one (`VITE_API_URL`, normally empty).
-
-## Ollama (optional)
-
-```powershell
-ollama pull llama3.2:3b
+```text
+http://localhost:5173
 ```
 
-Ollama normally runs in the background on Windows. Change the model with `OLLAMA_MODEL`, or set `LLM_ENABLED=false`. The first call after a cold start can take several seconds.
+*Setup commands and paths will be finalized as the implementation evolves.*
 
-## Database
+---
 
-**SQLite (default):** nothing to install; the file is `backend/dealhunter.db`.
+## 🧪 Testing
 
-**PostgreSQL:** start Docker Desktop, then:
+Backend tests:
 
-```powershell
-cd dealhunter
-docker compose up -d postgres
-# in backend\.env uncomment:
-# DATABASE_URL=postgresql+psycopg://dealhunter:dealhunter@localhost:5432/dealhunter
-cd backend
-alembic upgrade head
+```bash
+pytest
 ```
 
-## Tests
+Frontend tests:
 
-```powershell
-cd dealhunter\backend;  .\.venv\Scripts\python -m pytest
-cd ..\frontend;         npm test;  npm run build
+```bash
+npm test
 ```
 
-Tests use an in-memory database, mocked HTTP and no LLM.
+The project aims to test agent workflows, product filtering, scoring logic, API endpoints, authentication, and user-data isolation.
 
-## API
+---
 
-Interactive documentation: <http://localhost:8000/docs>. All endpoints except register, login and health need `Authorization: Bearer <token>`.
+## 🗺️ Development Roadmap
 
-| Method and path | Purpose |
-|---|---|
-| `POST /api/auth/register`, `POST /api/auth/login`, `GET /api/auth/me` | Accounts |
-| `POST /api/shopping/parse` | Planner only, for editing requirements |
-| `POST /api/shopping/search` | Start research (202) |
-| `GET /api/shopping/search/{id}`, `GET /api/shopping/history` | Results, history |
-| `GET /api/agents/status/{id}`, `GET /api/agents/events/{id}` | Status snapshot, SSE stream |
-| `GET /api/products`, `/{id}`, `/compare?ids=1,2`, `/{id}/price-history` | Catalogue |
-| `POST /api/products/{id}/simulate-price-drop` | Demo mode only |
-| `GET/PUT/DELETE /api/preferences`, `POST /api/preferences/feedback` | Preferences |
-| `GET/POST /api/watchlist`, `DELETE /api/watchlist/{id}`, `PUT /api/watchlist/{id}/alert`, `POST /api/watchlist/check` | Watchlist and alerts |
-| `GET /api/notifications`, `PATCH /api/notifications/{id}/read` | Notifications |
-| `GET /api/health` | Health, mode, providers, LLM |
+| Phase | Milestone                           |
+| ----- | ----------------------------------- |
+| 00    | Architecture & Security Design      |
+| 01    | Project Foundation & Environment    |
+| 02    | Database & Authentication           |
+| 03    | Product Data & Provider Adapters    |
+| 04    | AI Requirement Planner              |
+| 05    | LangGraph Agent Workflow            |
+| 06    | Comparison, Verification & Ranking  |
+| 07    | Frontend Dashboard                  |
+| 08    | Watchlists & Price Tracking         |
+| 09    | Testing, Deployment & Documentation |
 
-## Demo mode
+---
 
-`DEMO_MODE=true` (default) uses 29 invented products (laptops, smartphones, headphones, monitors) with fictional brands, sellers, prices, reviews and **simulated** price history. The UI shows a permanent banner. Demo listings have no product links. Regenerate with `python data\generate_demo_data.py`.
+## 💡 Engineering Principles
 
-The simulate-drop button changes the shared sample price, so every local account sees it. To reset, stop the backend, delete `backend\dealhunter.db*` and run `alembic upgrade head`.
+- **Agentic, not just conversational:** The system should perform useful multi-step work.
+- **Evidence over assumptions:** Recommendations should be supported by available data.
+- **Transparent decisions:** Users should understand why a product is recommended.
+- **Security by design:** User information must remain isolated and protected.
+- **Reliable fallbacks:** The application should remain useful when an AI model or provider is unavailable.
+- **Modular architecture:** New product categories and data providers should be easy to add.
 
-## Supported data providers
+---
 
-Demo, SerpApi Google Shopping and a documented JSON partner feed. See [docs/PROVIDERS.md](docs/PROVIDERS.md). **The two live adapters have only been tested against mocked responses.**
+## 🔮 Future Possibilities
 
-## Known limitations
+- More e-commerce provider integrations.
+- Smarter personalized recommendation models.
+- Price-drop prediction using historical data.
+- Voice-based shopping assistant.
+- Browser-based product research.
+- Advanced deal discovery and notification workflows.
 
-- Live adapters are unverified against real services; there is no direct marketplace integration.
-- Live shopping results rarely state warranty or full specs and carry no review text.
-- The request parser is English and rule-based, built for the four categories; unusual phrasing can be missed, so check the extracted requirements.
-- Review themes come from keyword matching and can misread sarcasm or negation.
-- The trust score is a heuristic, not an authenticity check.
-- Alerts are in-app only. Scheduled checks run only while the backend is running; in demo mode no external prices change.
-- Rate limiting and background workers are per process; run a single backend instance.
-- Tokens are kept in `localStorage` and cannot be revoked before expiry. Use HTTPS, HttpOnly cookies and a shared limiter before any public deployment.
-- Prices are INR only.
-- PostgreSQL support: migrations generate valid DDL offline, but the app has not been run against a live PostgreSQL server yet.
+---
 
-## Future improvements
+## 👨‍💻 Author
 
-Real provider validation and more adapters, email/push notifications, benchmark-based CPU/GPU scores, token revocation, a task queue for multiple instances, more categories and currencies.
+**Jeevan**
+
+AI & Machine Learning Engineering Student
+
+- GitHub: [https://github.com/Jeevan-33](https://github.com/Jeevan-33)
+
+---
+
+## ⭐ Support the Project
+
+If you find this project interesting, consider giving it a ⭐ on GitHub.
+
+Contributions, ideas, and feedback are welcome!
+
+\<p align="center">
+&#x20; \<b>DealHunter — Hunt Smarter. Buy Better. 🚀\</b>
+\</p>
