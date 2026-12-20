@@ -1,15 +1,14 @@
-# 🕵️ DealHunter — Your Autonomous AI Shopping Intelligence Agent
+# 🕵️ DealHunter — Autonomous AI Shopping Intelligence
 
-\<p align="center">   \<b>Don't just search for products. Let AI hunt for the best deal.\</b> \</p>
+> **Don't just search for products. Let AI hunt for the best deal.**
 
-\<p align="center">   An Agentic AI-powered shopping intelligence platform that researches products, compares specifications, analyzes review evidence, evaluates seller reliability, and helps users make smarter purchasing decisions. \</p>
+An Agentic AI-powered shopping intelligence platform that researches products, compares specifications, analyzes review evidence, evaluates seller reliability, and helps users make smarter purchasing decisions.
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Project-Agentic%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Project-Agentic%20AI-8A2BE2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/License-TBD-lightgrey?style=for-the-badge](https://img.shields.io/badge/License-TBD-lightgrey?style=for-the-badge)" />
-\</p>
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-Multi--Agent-8A2BE2?style=for-the-badge)
+![Development](https://img.shields.io/badge/Status-In_Development-orange?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-1C3C3C?style=for-the-badge)
+![License](https://img.shields.io/badge/License-TBD-lightgrey?style=for-the-badge)
 
 ---
 
@@ -19,11 +18,11 @@ Online shopping often means opening multiple websites, comparing dozens of produ
 
 **DealHunter aims to automate that entire decision-making process.**
 
-Instead of simply returning a list of products, DealHunter uses a coordinated AI workflow to understand what you need, research available options, compare evidence, and explain which products best match your requirements.
+Instead of simply returning a list of products, DealHunter uses a coordinated AI workflow to understand your requirements, research available options, compare evidence, and explain which products best match your needs.
 
-### 🎯 Example
+### 🎯 Real-world example
 
-You ask:
+Imagine asking:
 
 > Find me a laptop under ₹75,000 for AI/ML development, coding, and gaming. I need at least 16GB RAM, a dedicated GPU, good battery life, and upgradeable memory.
 
@@ -38,7 +37,7 @@ DealHunter aims to:
 7. 📊 Explain the advantages and disadvantages of each recommendation.
 8. 🔔 Help track prices and target-price alerts.
 
-**The goal: Less searching. Better decisions. Smarter shopping.**
+**Less searching. Better decisions. Smarter shopping.**
 
 ---
 
@@ -46,25 +45,23 @@ DealHunter aims to:
 
 A traditional shopping application mainly retrieves and displays products.
 
-DealHunter is designed around a more intelligent workflow:
+DealHunter is designed to go further.
 
-**Understand → Plan → Research → Compare → Verify → Decide**
-
-It uses specialized AI workflow components that cooperate to complete a user's shopping objective.
+It uses specialized AI workflow components that cooperate to accomplish a shopping objective.
 
 ### 🤖 Multi-Agent Architecture
 
-| Agent / Component             | Responsibility                                                         |
-| ----------------------------- | ---------------------------------------------------------------------- |
-| 🧠 Planner Agent              | Understands user intent and extracts shopping requirements.            |
-| 🔎 Product Research Agent     | Searches supported providers and collects product listings.            |
-| ⚖️ Comparison Agent           | Compares specifications, prices, and product features.                 |
-| ⭐ Review Intelligence Agent   | Analyzes available review evidence and sentiment.                      |
-| 🛡️ Trust & Reliability Agent | Evaluates seller/source evidence and data freshness.                   |
-| 👤 User Preference Agent      | Uses explicit user preferences to personalize recommendations.         |
-| 🏆 Decision Agent             | Applies constraints and transparent scoring to rank suitable products. |
+| Agent | Responsibility |
+|---|---|
+| 🧠 Planner Agent | Understands user intent and extracts shopping requirements. |
+| 🔎 Product Research Agent | Searches supported providers and collects product listings. |
+| ⚖️ Comparison Agent | Compares specifications, prices, and product features. |
+| ⭐ Review Intelligence Agent | Analyzes available review evidence and sentiment. |
+| 🛡️ Trust & Reliability Agent | Evaluates seller/source evidence and data freshness. |
+| 👤 User Preference Agent | Uses explicit preferences to personalize recommendations. |
+| 🏆 Decision Agent | Applies constraints and transparent scoring to rank products. |
 
-### 🔄 How the workflow operates
+### 🔄 How DealHunter works
 
 ```mermaid
 flowchart TD
@@ -84,22 +81,22 @@ The workflow is coordinated using **LangGraph**, allowing components to share st
 
 ## 🛠️ Technology Stack
 
-| Layer               | Technologies            |
-| ------------------- | ----------------------- |
-| Frontend            | React, TypeScript, Vite |
-| UI                  | Tailwind CSS, shadcn/ui |
-| Backend             | Python, FastAPI         |
-| AI Models           | Ollama, Qwen            |
-| Agent Orchestration | LangGraph               |
-| AI Integrations     | LangChain (optional)    |
-| Database            | PostgreSQL              |
-| ORM & Migrations    | SQLAlchemy, Alembic     |
-| Background Jobs     | APScheduler             |
-| Testing             | Pytest, HTTPX, Vitest   |
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| UI | Tailwind CSS, shadcn/ui |
+| Backend | Python, FastAPI |
+| AI Models | Ollama, Qwen |
+| Agent Orchestration | LangGraph |
+| AI Integrations | LangChain (optional) |
+| Database | PostgreSQL |
+| ORM & Migrations | SQLAlchemy, Alembic |
+| Background Jobs | APScheduler |
+| Testing | Pytest, HTTPX, Vitest |
 
 ---
 
-## ✨ Planned Features
+## ✨ Features & Development Progress
 
 - [x] Project architecture and security planning
 - [x] Natural-language shopping requirement extraction
@@ -116,7 +113,7 @@ The workflow is coordinated using **LangGraph**, allowing components to share st
 - [x] Authentication and user-specific data isolation
 - [ ] Automated tests and deployment
 
-*Feature checkboxes represent project progress and will be updated as implementation is completed.*
+*Progress indicators will be maintained as implementation and verification continue.*
 
 ---
 
@@ -124,27 +121,27 @@ The workflow is coordinated using **LangGraph**, allowing components to share st
 
 DealHunter is designed to use a transparent scoring system rather than relying entirely on an LLM's opinion.
 
-Proposed scoring weights:
+### Proposed scoring model
 
-| Evaluation Factor           | Weight |
-| --------------------------- | -----: |
-| Specification Match         |    35% |
-| Value for Money             |    25% |
-| User Preference Match       |    15% |
-| Review Evidence             |    15% |
-| Seller / Source Reliability |    10% |
+| Evaluation Factor | Weight |
+|---|---:|
+| Specification Match | 35% |
+| Value for Money | 25% |
+| User Preference Match | 15% |
+| Review Evidence | 15% |
+| Seller / Source Reliability | 10% |
 
 Hard requirements, such as maximum budget or minimum RAM, are checked separately.
 
 Missing information is treated as uncertainty rather than automatically receiving a perfect score.
 
-**Important design principle:** Deterministic Python logic handles calculations and ranking. LLMs help interpret requirements and explain results.
+> **Engineering principle:** Deterministic Python logic handles calculations and ranking. LLMs help interpret requirements and explain results.
 
 ---
 
 ## 🔐 Security & Reliability
 
-DealHunter is being designed with security and trustworthy recommendations in mind.
+DealHunter is designed with security and trustworthy recommendations in mind.
 
 - Secure authentication and password hashing.
 - User-specific data isolation.
@@ -194,7 +191,7 @@ DealHunter/
 └── README.md
 ```
 
-*The structure above represents the intended architecture and may evolve during development.*
+*The structure represents the intended architecture and may evolve during development.*
 
 ---
 
@@ -223,7 +220,7 @@ cd backend
 python -m venv .venv
 ```
 
-Activate it on Windows:
+Activate on Windows:
 
 ```powershell
 .venv\Scripts\Activate.ps1
@@ -237,9 +234,9 @@ pip install -r requirements.txt
 
 ### 3. Set up Ollama
 
-Install Ollama from:
+Install Ollama:
 
-[https://ollama.com/](https://ollama.com/)
+https://ollama.com/
 
 Download a supported model:
 
@@ -247,7 +244,7 @@ Download a supported model:
 ollama pull qwen2.5:7b
 ```
 
-Start the Ollama service:
+Start the service:
 
 ```bash
 ollama serve
@@ -257,9 +254,9 @@ Model selection depends on available system resources.
 
 ### 4. Configure environment variables
 
-Create your local `.env` file using `.env.example` as a reference.
+Create a local `.env` file using `.env.example` as a reference.
 
-Never publish credentials or API keys.
+Never publish API keys, passwords, or credentials.
 
 ### 5. Run the backend
 
@@ -267,17 +264,13 @@ Never publish credentials or API keys.
 uvicorn app.main:app --reload
 ```
 
-Backend API:
+Backend:
 
-```text
-http://localhost:8000
-```
+`http://localhost:8000`
 
 Interactive API documentation:
 
-```text
-http://localhost:8000/docs
-```
+`http://localhost:8000/docs`
 
 ### 6. Run the frontend
 
@@ -291,57 +284,55 @@ npm run dev
 
 Frontend:
 
-```text
-http://localhost:5173
-```
+`http://localhost:5173`
 
-*Setup commands and paths will be finalized as the implementation evolves.*
+*Setup commands and paths should be kept aligned with the actual implementation.*
 
 ---
 
 ## 🧪 Testing
 
-Backend tests:
+Backend:
 
 ```bash
 pytest
 ```
 
-Frontend tests:
+Frontend:
 
 ```bash
 npm test
 ```
 
-The project aims to test agent workflows, product filtering, scoring logic, API endpoints, authentication, and user-data isolation.
+Testing covers agent workflows, product filtering, scoring logic, API endpoints, authentication, and user-data isolation as these components are implemented.
 
 ---
 
 ## 🗺️ Development Roadmap
 
-| Phase | Milestone                           |
-| ----- | ----------------------------------- |
-| 00    | Architecture & Security Design      |
-| 01    | Project Foundation & Environment    |
-| 02    | Database & Authentication           |
-| 03    | Product Data & Provider Adapters    |
-| 04    | AI Requirement Planner              |
-| 05    | LangGraph Agent Workflow            |
-| 06    | Comparison, Verification & Ranking  |
-| 07    | Frontend Dashboard                  |
-| 08    | Watchlists & Price Tracking         |
-| 09    | Testing, Deployment & Documentation |
+| Phase | Milestone |
+|---|---|
+| 00 | Architecture & Security Design |
+| 01 | Project Foundation & Environment |
+| 02 | Database & Authentication |
+| 03 | Product Data & Provider Adapters |
+| 04 | AI Requirement Planner |
+| 05 | LangGraph Agent Workflow |
+| 06 | Comparison, Verification & Ranking |
+| 07 | Frontend Dashboard |
+| 08 | Watchlists & Price Tracking |
+| 09 | Testing, Deployment & Documentation |
 
 ---
 
 ## 💡 Engineering Principles
 
-- **Agentic, not just conversational:** The system should perform useful multi-step work.
+- **Agentic, not just conversational:** Perform useful multi-step work.
 - **Evidence over assumptions:** Recommendations should be supported by available data.
-- **Transparent decisions:** Users should understand why a product is recommended.
-- **Security by design:** User information must remain isolated and protected.
-- **Reliable fallbacks:** The application should remain useful when an AI model or provider is unavailable.
-- **Modular architecture:** New product categories and data providers should be easy to add.
+- **Transparent decisions:** Explain why a product is recommended.
+- **Security by design:** Protect and isolate user information.
+- **Reliable fallbacks:** Remain useful when a model or provider is unavailable.
+- **Modular architecture:** Make new product categories and providers easy to add.
 
 ---
 
@@ -362,7 +353,7 @@ The project aims to test agent workflows, product filtering, scoring logic, API 
 
 AI & Machine Learning Engineering Student
 
-- GitHub: [https://github.com/Jeevan-33](https://github.com/Jeevan-33)
+- GitHub: [Jeevan-33](https://github.com/Jeevan-33)
 
 ---
 
@@ -372,6 +363,12 @@ If you find this project interesting, consider giving it a ⭐ on GitHub.
 
 Contributions, ideas, and feedback are welcome!
 
-\<p align="center">
-&#x20; \<b>DealHunter — Hunt Smarter. Buy Better. 🚀\</b>
-\</p>
+---
+
+<p align="center">
+
+**🕵️ DealHunter**
+
+*Hunt Smarter. Buy Better. 🚀*
+
+</p>
