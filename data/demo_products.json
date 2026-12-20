@@ -1,0 +1,2888 @@
+{
+ "data_mode": "demo",
+ "notice": "Fictional sample data. Not real products, prices, sellers or reviews.",
+ "products": [
+  {
+   "id": "L01",
+   "category": "laptop",
+   "brand": "Kestrel",
+   "title": "Kestrel Forge 15",
+   "specs": {
+    "processor": "AMD Ryzen 7 7840HS",
+    "ram": "16 GB DDR5",
+    "storage": "512GB SSD",
+    "gpu": "NVIDIA RTX 4060 8GB",
+    "battery_wh": 76,
+    "battery_hours": 7.5,
+    "display": "15.6 inch",
+    "refresh_rate": "144 Hz",
+    "weight_kg": 2.2,
+    "upgradeable_ram": true
+   },
+   "description": "[Demo record] Performance gaming laptop with two SODIMM slots.",
+   "listings": [
+    {
+     "seller": "DemoMart",
+     "price": 73990,
+     "rating": 4.4,
+     "review_count": 812,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       83080
+      ],
+      [
+       75,
+       82450
+      ],
+      [
+       60,
+       81020
+      ],
+      [
+       45,
+       81090
+      ],
+      [
+       30,
+       79640
+      ],
+      [
+       21,
+       78920
+      ],
+      [
+       14,
+       75480
+      ],
+      [
+       7,
+       75080
+      ],
+      [
+       0,
+       73990
+      ]
+     ]
+    },
+    {
+     "seller": "SampleBazaar",
+     "price": 74990,
+     "rating": 4.4,
+     "review_count": 812,
+     "availability": "in_stock",
+     "warranty_months": 24,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       84220
+      ],
+      [
+       75,
+       83420
+      ],
+      [
+       60,
+       82880
+      ],
+      [
+       45,
+       80270
+      ],
+      [
+       30,
+       79430
+      ],
+      [
+       21,
+       79330
+      ],
+      [
+       14,
+       77740
+      ],
+      [
+       7,
+       75550
+      ],
+      [
+       0,
+       74990
+      ]
+     ],
+     "title": "KESTREL Forge 15 Gaming Laptop 16 GB 512 GB SSD"
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Great performance for training small models, and upgrading RAM to 32GB was easy."
+    },
+    {
+     "rating": 4,
+     "text": "Gaming performance is excellent but the fans get loud under load."
+    },
+    {
+     "rating": 4,
+     "text": "Solid build quality and a bright display. Battery life is average."
+    },
+    {
+     "rating": 5,
+     "text": "Excellent value. Runs CUDA workloads smoothly and stays reasonably cool."
+    },
+    {
+     "rating": 3,
+     "text": "Fan noise is noticeable and the charger is heavy."
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "category": "laptop",
+   "brand": "Novatek",
+   "title": "Novatek Blade Pro 16",
+   "specs": {
+    "processor": "Intel Core i7-13650HX",
+    "ram": "16GB",
+    "storage": "1TB SSD",
+    "gpu": "RTX 4050 6GB",
+    "battery_wh": 80,
+    "battery_hours": 8,
+    "display": "16 inch",
+    "refresh_rate": "165 Hz",
+    "weight_kg": 2.4,
+    "upgradeable_ram": true
+   },
+   "description": "[Demo record] High core-count CPU with 1 TB storage.",
+   "listings": [
+    {
+     "seller": "SampleBazaar",
+     "price": 71490,
+     "rating": 4.2,
+     "review_count": 430,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       72290
+      ],
+      [
+       75,
+       70220
+      ],
+      [
+       60,
+       72280
+      ],
+      [
+       45,
+       72000
+      ],
+      [
+       30,
+       71080
+      ],
+      [
+       21,
+       70600
+      ],
+      [
+       14,
+       72670
+      ],
+      [
+       7,
+       71070
+      ],
+      [
+       0,
+       71490
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Fast for coding and compiling, and the 1TB storage is handy."
+    },
+    {
+     "rating": 4,
+     "text": "Keyboard is comfortable and the display is bright."
+    },
+    {
+     "rating": 3,
+     "text": "Gets hot while gaming and the fans are loud."
+    },
+    {
+     "rating": 5,
+     "text": "Easy to upgrade, great performance for the price."
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "category": "laptop",
+   "brand": "Aurelia",
+   "title": "Aurelia Zen Air 14",
+   "specs": {
+    "processor": "AMD Ryzen 7 8840U",
+    "ram": "16 GB LPDDR5",
+    "storage": "512 GB",
+    "gpu": "Integrated Radeon Graphics",
+    "battery_wh": 70,
+    "battery_hours": 14,
+    "display": "14 inch",
+    "refresh_rate": "90 Hz",
+    "weight_kg": 1.3,
+    "upgradeable_ram": false
+   },
+   "description": "[Demo record] Thin and light ultrabook without a dedicated GPU.",
+   "listings": [
+    {
+     "seller": "TestKart",
+     "price": 68990,
+     "rating": 4.5,
+     "review_count": 640,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       78350
+      ],
+      [
+       75,
+       77090
+      ],
+      [
+       60,
+       75850
+      ],
+      [
+       45,
+       74440
+      ],
+      [
+       30,
+       72690
+      ],
+      [
+       21,
+       72510
+      ],
+      [
+       14,
+       70470
+      ],
+      [
+       7,
+       71250
+      ],
+      [
+       0,
+       68990
+      ]
+     ]
+    },
+    {
+     "seller": "MockElectronics",
+     "price": 69490,
+     "rating": 4.5,
+     "review_count": 640,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       78160
+      ],
+      [
+       75,
+       77490
+      ],
+      [
+       60,
+       77110
+      ],
+      [
+       45,
+       76530
+      ],
+      [
+       30,
+       74010
+      ],
+      [
+       21,
+       72370
+      ],
+      [
+       14,
+       70850
+      ],
+      [
+       7,
+       71110
+      ],
+      [
+       0,
+       69490
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Battery lasts all day and it is very light."
+    },
+    {
+     "rating": 4,
+     "text": "Quiet and cool, but RAM is soldered."
+    },
+    {
+     "rating": 5,
+     "text": "Excellent display and great battery life for coding."
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "category": "laptop",
+   "brand": "Vertex",
+   "title": "Vertex Titan 15",
+   "specs": {
+    "processor": "AMD Ryzen 7 7735HS",
+    "ram": "16GB DDR5",
+    "storage": "512GB SSD",
+    "gpu": "RTX 4060 8GB",
+    "battery_wh": 57,
+    "battery_hours": 5,
+    "display": "15.6 inch",
+    "refresh_rate": "144 Hz",
+    "weight_kg": 2.2,
+    "upgradeable_ram": true
+   },
+   "description": "[Demo record] Budget-friendly RTX 4060 machine with a small battery.",
+   "listings": [
+    {
+     "seller": "MockElectronics",
+     "price": 69990,
+     "rating": 4.0,
+     "review_count": 255,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       71210
+      ],
+      [
+       75,
+       70890
+      ],
+      [
+       60,
+       70910
+      ],
+      [
+       45,
+       69690
+      ],
+      [
+       30,
+       69870
+      ],
+      [
+       21,
+       70830
+      ],
+      [
+       14,
+       69140
+      ],
+      [
+       7,
+       69630
+      ],
+      [
+       0,
+       69990
+      ]
+     ]
+    },
+    {
+     "seller": "DemoMart",
+     "price": 70990,
+     "rating": 4.0,
+     "review_count": 255,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       71420
+      ],
+      [
+       75,
+       71510
+      ],
+      [
+       60,
+       71460
+      ],
+      [
+       45,
+       69890
+      ],
+      [
+       30,
+       71330
+      ],
+      [
+       21,
+       71080
+      ],
+      [
+       14,
+       70340
+      ],
+      [
+       7,
+       70890
+      ],
+      [
+       0,
+       70990
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Great gaming performance for the money."
+    },
+    {
+     "rating": 2,
+     "text": "Battery drains very quickly, barely lasts four hours."
+    },
+    {
+     "rating": 4,
+     "text": "RAM upgrade was simple. Display colours are dull."
+    },
+    {
+     "rating": 3,
+     "text": "Battery life is poor and the fans are loud."
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "category": "laptop",
+   "brand": "Kestrel",
+   "title": "Kestrel Forge 15 Max",
+   "specs": {
+    "processor": "AMD Ryzen 9 7940HS",
+    "ram": "16 GB DDR5",
+    "storage": "1TB SSD",
+    "gpu": "RTX 4070 8GB",
+    "battery_wh": 90,
+    "battery_hours": 8,
+    "display": "16 inch",
+    "refresh_rate": "240 Hz",
+    "weight_kg": 2.5,
+    "upgradeable_ram": true
+   },
+   "description": "[Demo record] Step-up model slightly above mid-range budgets.",
+   "listings": [
+    {
+     "seller": "DemoMart",
+     "price": 82990,
+     "rating": 4.6,
+     "review_count": 190,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       84450
+      ],
+      [
+       75,
+       83410
+      ],
+      [
+       60,
+       83160
+      ],
+      [
+       45,
+       83540
+      ],
+      [
+       30,
+       84010
+      ],
+      [
+       21,
+       83810
+      ],
+      [
+       14,
+       82180
+      ],
+      [
+       7,
+       81590
+      ],
+      [
+       0,
+       82990
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Outstanding performance for AI development and gaming."
+    },
+    {
+     "rating": 5,
+     "text": "Excellent display and the build quality is superb."
+    },
+    {
+     "rating": 4,
+     "text": "Powerful but expensive and heavy."
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "category": "laptop",
+   "brand": "Novatek",
+   "title": "Novatek Lite 15",
+   "specs": {
+    "processor": "Intel Core i5-1335U",
+    "ram": "8GB",
+    "storage": "512GB SSD",
+    "gpu": "Intel Iris Xe",
+    "battery_wh": 45,
+    "battery_hours": 7,
+    "display": "15.6 inch",
+    "refresh_rate": "60 Hz",
+    "weight_kg": 1.7,
+    "upgradeable_ram": true
+   },
+   "description": "[Demo record] Everyday productivity laptop.",
+   "listings": [
+    {
+     "seller": "SampleBazaar",
+     "price": 45990,
+     "rating": 3.9,
+     "review_count": 1200,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       45830
+      ],
+      [
+       75,
+       45270
+      ],
+      [
+       60,
+       46670
+      ],
+      [
+       45,
+       46100
+      ],
+      [
+       30,
+       46350
+      ],
+      [
+       21,
+       45510
+      ],
+      [
+       14,
+       45990
+      ],
+      [
+       7,
+       46630
+      ],
+      [
+       0,
+       45990
+      ]
+     ]
+    },
+    {
+     "seller": "TestKart",
+     "price": 46490,
+     "rating": 3.9,
+     "review_count": 1200,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       46730
+      ],
+      [
+       75,
+       45890
+      ],
+      [
+       60,
+       45890
+      ],
+      [
+       45,
+       46900
+      ],
+      [
+       30,
+       46560
+      ],
+      [
+       21,
+       46900
+      ],
+      [
+       14,
+       46370
+      ],
+      [
+       7,
+       46630
+      ],
+      [
+       0,
+       46490
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Good for office work and light coding."
+    },
+    {
+     "rating": 3,
+     "text": "Struggles with games and the display is dim."
+    },
+    {
+     "rating": 4,
+     "text": "Good value for students."
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "category": "laptop",
+   "brand": "Orbit",
+   "title": "Orbit Strike G15",
+   "specs": {
+    "processor": "Intel Core i5-12450H",
+    "ram": "16GB",
+    "storage": "512GB SSD",
+    "gpu": "RTX 3050 4GB",
+    "battery_wh": 52,
+    "battery_hours": 5,
+    "display": "15.6 inch",
+    "refresh_rate": "144 Hz",
+    "weight_kg": 2.2,
+    "upgradeable_ram": true
+   },
+   "description": "[Demo record] Entry-level gaming laptop.",
+   "listings": [
+    {
+     "seller": "TestKart",
+     "price": 58990,
+     "rating": 4.1,
+     "review_count": 980,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       58390
+      ],
+      [
+       75,
+       60050
+      ],
+      [
+       60,
+       59010
+      ],
+      [
+       45,
+       58120
+      ],
+      [
+       30,
+       58030
+      ],
+      [
+       21,
+       58160
+      ],
+      [
+       14,
+       59260
+      ],
+      [
+       7,
+       59610
+      ],
+      [
+       0,
+       58990
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Good value for entry-level gaming."
+    },
+    {
+     "rating": 3,
+     "text": "Battery drains fast and the screen colours are dull."
+    },
+    {
+     "rating": 4,
+     "text": "Handles programming well and RAM is upgradeable."
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "category": "laptop",
+   "brand": "Orbit",
+   "title": "Orbit Creator 14",
+   "specs": {
+    "processor": "Intel Core i7-13700H",
+    "ram": "16GB",
+    "storage": "1TB SSD",
+    "gpu": "RTX 4050 6GB",
+    "battery_wh": 73,
+    "battery_hours": 9,
+    "display": "14 inch",
+    "refresh_rate": "120 Hz",
+    "weight_kg": 1.6
+   },
+   "description": "[Demo record] Compact creator laptop. The sample source omits RAM upgradeability.",
+   "listings": [
+    {
+     "seller": "MockElectronics",
+     "price": 74500,
+     "rating": null,
+     "review_count": null,
+     "availability": "in_stock",
+     "warranty_months": null,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       69540
+      ],
+      [
+       75,
+       69630
+      ],
+      [
+       60,
+       70850
+      ],
+      [
+       45,
+       71150
+      ],
+      [
+       30,
+       71230
+      ],
+      [
+       21,
+       72690
+      ],
+      [
+       14,
+       74380
+      ],
+      [
+       7,
+       74330
+      ],
+      [
+       0,
+       74500
+      ]
+     ]
+    }
+   ],
+   "reviews": []
+  },
+  {
+   "id": "L09",
+   "category": "laptop",
+   "brand": "Lumina",
+   "title": "Lumina Edge 15",
+   "specs": {
+    "processor": "AMD Ryzen 5 7535HS",
+    "ram": "16 GB",
+    "storage": "512 GB SSD",
+    "gpu": "AMD Radeon RX 7600S 8GB",
+    "battery_wh": 70,
+    "battery_hours": 9,
+    "display": "15.6 inch",
+    "refresh_rate": "144 Hz",
+    "weight_kg": 2.2,
+    "upgradeable_ram": true
+   },
+   "description": "[Demo record] All-AMD gaming laptop.",
+   "listings": [
+    {
+     "seller": "DemoMart",
+     "price": 64990,
+     "rating": 4.1,
+     "review_count": 86,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       74510
+      ],
+      [
+       75,
+       73040
+      ],
+      [
+       60,
+       71270
+      ],
+      [
+       45,
+       71010
+      ],
+      [
+       30,
+       68630
+      ],
+      [
+       21,
+       68250
+      ],
+      [
+       14,
+       67160
+      ],
+      [
+       7,
+       67190
+      ],
+      [
+       0,
+       64990
+      ]
+     ]
+    },
+    {
+     "seller": "SampleBazaar",
+     "price": 65990,
+     "rating": 4.1,
+     "review_count": 86,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 12,
+     "history": [
+      [
+       90,
+       76120
+      ],
+      [
+       75,
+       73510
+      ],
+      [
+       60,
+       72920
+      ],
+      [
+       45,
+       71000
+      ],
+      [
+       30,
+       71590
+      ],
+      [
+       21,
+       70330
+      ],
+      [
+       14,
+       67820
+      ],
+      [
+       7,
+       67470
+      ],
+      [
+       0,
+       65990
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Quiet fans and good battery for a gaming laptop."
+    },
+    {
+     "rating": 4,
+     "text": "Good performance but limited CUDA support for AI work."
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "category": "laptop",
+   "brand": "Vertex",
+   "title": "Vertex Titan 16",
+   "specs": {
+    "processor": "Intel Core i7-14650HX",
+    "ram": "32GB DDR5",
+    "storage": "1TB SSD",
+    "gpu": "RTX 4060 8GB",
+    "battery_wh": 83,
+    "battery_hours": 6.5,
+    "display": "16 inch",
+    "refresh_rate": "165 Hz",
+    "weight_kg": 2.6,
+    "upgradeable_ram": true
+   },
+   "description": "[Demo record] High-memory configuration.",
+   "listings": [
+    {
+     "seller": "SampleBazaar",
+     "price": 89990,
+     "rating": 4.3,
+     "review_count": 145,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       101460
+      ],
+      [
+       75,
+       101860
+      ],
+      [
+       60,
+       99570
+      ],
+      [
+       45,
+       98770
+      ],
+      [
+       30,
+       96390
+      ],
+      [
+       21,
+       93100
+      ],
+      [
+       14,
+       92570
+      ],
+      [
+       7,
+       90010
+      ],
+      [
+       0,
+       89990
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "32GB out of the box is excellent for ML work."
+    },
+    {
+     "rating": 4,
+     "text": "Very fast but heavy."
+    },
+    {
+     "rating": 3,
+     "text": "Fans are loud under load."
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "category": "laptop",
+   "brand": "Aurelia",
+   "title": "Aurelia Zen 15 Studio",
+   "specs": {
+    "processor": "AMD Ryzen 7 8845HS",
+    "ram": "16GB",
+    "storage": "1TB SSD",
+    "gpu": "RTX 4060 8GB",
+    "battery_wh": 84,
+    "battery_hours": 11,
+    "display": "15.6 inch",
+    "refresh_rate": "120 Hz",
+    "weight_kg": 1.9,
+    "upgradeable_ram": false
+   },
+   "description": "[Demo record] Long battery life, soldered memory.",
+   "listings": [
+    {
+     "seller": "TestKart",
+     "price": 74990,
+     "rating": 4.4,
+     "review_count": 98,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       76010
+      ],
+      [
+       75,
+       75890
+      ],
+      [
+       60,
+       74470
+      ],
+      [
+       45,
+       73800
+      ],
+      [
+       30,
+       76010
+      ],
+      [
+       21,
+       76200
+      ],
+      [
+       14,
+       73870
+      ],
+      [
+       7,
+       74950
+      ],
+      [
+       0,
+       74990
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Battery life is great for a laptop with a dedicated GPU."
+    },
+    {
+     "rating": 4,
+     "text": "RAM is soldered, which is disappointing."
+    },
+    {
+     "rating": 5,
+     "text": "Beautiful display and quiet fans."
+    }
+   ]
+  },
+  {
+   "id": "S01",
+   "category": "smartphone",
+   "brand": "Zenbyte",
+   "title": "Zenbyte Nova 5G",
+   "specs": {
+    "chipset": "Dimensity 8300",
+    "ram": "8GB",
+    "storage": "256GB",
+    "camera": "50 MP",
+    "ois": true,
+    "battery_mah": 5500,
+    "charging_w": 80,
+    "refresh_rate": "120Hz",
+    "display": 6.67,
+    "five_g": true
+   },
+   "description": "[Demo record] Balanced camera and battery phone.",
+   "listings": [
+    {
+     "seller": "MockElectronics",
+     "price": 27999,
+     "rating": 4.3,
+     "review_count": 2100,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       32400
+      ],
+      [
+       75,
+       31460
+      ],
+      [
+       60,
+       30560
+      ],
+      [
+       45,
+       30610
+      ],
+      [
+       30,
+       30410
+      ],
+      [
+       21,
+       29130
+      ],
+      [
+       14,
+       29010
+      ],
+      [
+       7,
+       28600
+      ],
+      [
+       0,
+       28000
+      ]
+     ]
+    },
+    {
+     "seller": "DemoMart",
+     "price": 28499,
+     "rating": 4.3,
+     "review_count": 2100,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       32970
+      ],
+      [
+       75,
+       32430
+      ],
+      [
+       60,
+       31750
+      ],
+      [
+       45,
+       31190
+      ],
+      [
+       30,
+       30710
+      ],
+      [
+       21,
+       29890
+      ],
+      [
+       14,
+       29670
+      ],
+      [
+       7,
+       28870
+      ],
+      [
+       0,
+       28500
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Camera is excellent in daylight and battery lasts two days."
+    },
+    {
+     "rating": 4,
+     "text": "Fast charging is great. Night photos are a bit soft."
+    },
+    {
+     "rating": 4,
+     "text": "Smooth performance and bright display."
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "category": "smartphone",
+   "brand": "Lumina",
+   "title": "Lumina Pixelate 8",
+   "specs": {
+    "chipset": "Snapdragon 7 Gen 3",
+    "ram": "8 GB",
+    "storage": "128 GB",
+    "camera": "64 MP",
+    "ois": true,
+    "battery_mah": 5000,
+    "charging_w": 67,
+    "refresh_rate": "120Hz",
+    "display": 6.67,
+    "five_g": true
+   },
+   "description": "[Demo record] Camera-focused phone.",
+   "listings": [
+    {
+     "seller": "DemoMart",
+     "price": 29499,
+     "rating": 4.5,
+     "review_count": 1500,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       27030
+      ],
+      [
+       75,
+       27400
+      ],
+      [
+       60,
+       27780
+      ],
+      [
+       45,
+       28300
+      ],
+      [
+       30,
+       28180
+      ],
+      [
+       21,
+       28430
+      ],
+      [
+       14,
+       28530
+      ],
+      [
+       7,
+       29380
+      ],
+      [
+       0,
+       29500
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Camera quality is outstanding, especially portraits."
+    },
+    {
+     "rating": 4,
+     "text": "Battery is good for a full day."
+    },
+    {
+     "rating": 3,
+     "text": "Heats up while recording video."
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "category": "smartphone",
+   "brand": "Orbit",
+   "title": "Orbit Max Power 6",
+   "specs": {
+    "chipset": "Snapdragon 6 Gen 1",
+    "ram": "8GB",
+    "storage": "128GB",
+    "camera": "50 MP",
+    "ois": false,
+    "battery_mah": 6000,
+    "charging_w": 33,
+    "refresh_rate": "120Hz",
+    "display": 6.78,
+    "five_g": true
+   },
+   "description": "[Demo record] Big-battery budget phone.",
+   "listings": [
+    {
+     "seller": "SampleBazaar",
+     "price": 18999,
+     "rating": 4.1,
+     "review_count": 5400,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       21360
+      ],
+      [
+       75,
+       21010
+      ],
+      [
+       60,
+       20880
+      ],
+      [
+       45,
+       20670
+      ],
+      [
+       30,
+       20180
+      ],
+      [
+       21,
+       19990
+      ],
+      [
+       14,
+       19690
+      ],
+      [
+       7,
+       19480
+      ],
+      [
+       0,
+       19000
+      ]
+     ]
+    },
+    {
+     "seller": "TestKart",
+     "price": 19499,
+     "rating": 4.1,
+     "review_count": 5400,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       22500
+      ],
+      [
+       75,
+       21940
+      ],
+      [
+       60,
+       21370
+      ],
+      [
+       45,
+       21190
+      ],
+      [
+       30,
+       20800
+      ],
+      [
+       21,
+       20240
+      ],
+      [
+       14,
+       20290
+      ],
+      [
+       7,
+       19740
+      ],
+      [
+       0,
+       19500
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Battery is amazing, easily two days."
+    },
+    {
+     "rating": 3,
+     "text": "Camera is average in low light."
+    },
+    {
+     "rating": 4,
+     "text": "Good value phone."
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "category": "smartphone",
+   "brand": "Zenbyte",
+   "title": "Zenbyte Nova Pro 5G",
+   "specs": {
+    "chipset": "Snapdragon 8 Gen 2",
+    "ram": "12GB",
+    "storage": "256GB",
+    "camera": "50 MP",
+    "ois": true,
+    "battery_mah": 5400,
+    "charging_w": 100,
+    "refresh_rate": "120Hz",
+    "display": 6.67,
+    "five_g": true
+   },
+   "description": "[Demo record] Near-flagship model.",
+   "listings": [
+    {
+     "seller": "TestKart",
+     "price": 34999,
+     "rating": 4.6,
+     "review_count": 760,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       32510
+      ],
+      [
+       75,
+       33140
+      ],
+      [
+       60,
+       33380
+      ],
+      [
+       45,
+       34080
+      ],
+      [
+       30,
+       33270
+      ],
+      [
+       21,
+       33960
+      ],
+      [
+       14,
+       34180
+      ],
+      [
+       7,
+       35150
+      ],
+      [
+       0,
+       35000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Flagship performance and excellent camera."
+    },
+    {
+     "rating": 5,
+     "text": "Charges incredibly fast and the display is superb."
+    },
+    {
+     "rating": 4,
+     "text": "A bit expensive but worth it."
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "category": "smartphone",
+   "brand": "Aurelia",
+   "title": "Aurelia One Lite",
+   "specs": {
+    "chipset": "Dimensity 6080",
+    "ram": "6GB",
+    "storage": "128GB",
+    "camera": "48 MP",
+    "ois": false,
+    "battery_mah": 5000,
+    "charging_w": 18,
+    "refresh_rate": "90Hz",
+    "display": 6.67,
+    "five_g": true
+   },
+   "description": "[Demo record] Entry-level phone.",
+   "listings": [
+    {
+     "seller": "MockElectronics",
+     "price": 12999,
+     "rating": 3.8,
+     "review_count": 3300,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       14670
+      ],
+      [
+       75,
+       14610
+      ],
+      [
+       60,
+       14200
+      ],
+      [
+       45,
+       13990
+      ],
+      [
+       30,
+       13890
+      ],
+      [
+       21,
+       13860
+      ],
+      [
+       14,
+       13260
+      ],
+      [
+       7,
+       13370
+      ],
+      [
+       0,
+       13000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Good value for basic use."
+    },
+    {
+     "rating": 2,
+     "text": "Slow charging and laggy sometimes."
+    },
+    {
+     "rating": 4,
+     "text": "Battery is good."
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "category": "smartphone",
+   "brand": "Vertex",
+   "title": "Vertex Snap X",
+   "specs": {
+    "chipset": "Dimensity 7200",
+    "ram": "8GB",
+    "storage": "256GB",
+    "camera": "108 MP",
+    "ois": false,
+    "battery_mah": 5000,
+    "charging_w": 45,
+    "refresh_rate": "120Hz",
+    "display": 6.67,
+    "five_g": true
+   },
+   "description": "[Demo record] High-resolution sensor without stabilisation.",
+   "listings": [
+    {
+     "seller": "DemoMart",
+     "price": 23999,
+     "rating": 3.9,
+     "review_count": 640,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       26970
+      ],
+      [
+       75,
+       27370
+      ],
+      [
+       60,
+       26810
+      ],
+      [
+       45,
+       26500
+      ],
+      [
+       30,
+       26050
+      ],
+      [
+       21,
+       25560
+      ],
+      [
+       14,
+       24550
+      ],
+      [
+       7,
+       24410
+      ],
+      [
+       0,
+       24000
+      ]
+     ]
+    },
+    {
+     "seller": "SampleBazaar",
+     "price": 24999,
+     "rating": 3.9,
+     "review_count": 640,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       28240
+      ],
+      [
+       75,
+       27970
+      ],
+      [
+       60,
+       27230
+      ],
+      [
+       45,
+       27080
+      ],
+      [
+       30,
+       27190
+      ],
+      [
+       21,
+       26100
+      ],
+      [
+       14,
+       26130
+      ],
+      [
+       7,
+       25400
+      ],
+      [
+       0,
+       25000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Daylight photos are detailed."
+    },
+    {
+     "rating": 2,
+     "text": "Camera struggles at night despite the megapixels."
+    },
+    {
+     "rating": 3,
+     "text": "Software has bloatware and occasional bugs."
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "category": "smartphone",
+   "brand": "Kestrel",
+   "title": "Kestrel Swift 5",
+   "specs": {
+    "chipset": "Snapdragon 7s Gen 2",
+    "ram": "8GB",
+    "storage": "256GB",
+    "camera": "50 MP",
+    "ois": true,
+    "battery_mah": 5100,
+    "charging_w": 67,
+    "refresh_rate": "120Hz",
+    "display": 6.67,
+    "five_g": true
+   },
+   "description": "[Demo record] New listing with no reviews yet in the sample set.",
+   "listings": [
+    {
+     "seller": "SampleBazaar",
+     "price": 25999,
+     "rating": null,
+     "review_count": null,
+     "availability": "in_stock",
+     "warranty_months": null,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       24360
+      ],
+      [
+       75,
+       24620
+      ],
+      [
+       60,
+       24900
+      ],
+      [
+       45,
+       25010
+      ],
+      [
+       30,
+       25080
+      ],
+      [
+       21,
+       25030
+      ],
+      [
+       14,
+       25280
+      ],
+      [
+       7,
+       25360
+      ],
+      [
+       0,
+       26000
+      ]
+     ]
+    }
+   ],
+   "reviews": []
+  },
+  {
+   "id": "H01",
+   "category": "headphones",
+   "brand": "Sonik",
+   "title": "Sonik Hush 700",
+   "specs": {
+    "form_factor": "over-ear",
+    "wireless": true,
+    "anc": true,
+    "battery_hours": 40,
+    "driver_mm": 40,
+    "microphone": true,
+    "multipoint": true
+   },
+   "description": "[Demo record] ANC over-ear with multipoint.",
+   "listings": [
+    {
+     "seller": "TestKart",
+     "price": 7999,
+     "rating": 4.4,
+     "review_count": 3200,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       9190
+      ],
+      [
+       75,
+       8850
+      ],
+      [
+       60,
+       8860
+      ],
+      [
+       45,
+       8700
+      ],
+      [
+       30,
+       8660
+      ],
+      [
+       21,
+       8320
+      ],
+      [
+       14,
+       8410
+      ],
+      [
+       7,
+       8020
+      ],
+      [
+       0,
+       8000
+      ]
+     ]
+    },
+    {
+     "seller": "MockElectronics",
+     "price": 8499,
+     "rating": 4.4,
+     "review_count": 3200,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       9590
+      ],
+      [
+       75,
+       9570
+      ],
+      [
+       60,
+       9450
+      ],
+      [
+       45,
+       9160
+      ],
+      [
+       30,
+       8980
+      ],
+      [
+       21,
+       9060
+      ],
+      [
+       14,
+       8720
+      ],
+      [
+       7,
+       8680
+      ],
+      [
+       0,
+       8500
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Noise cancellation is excellent for the price."
+    },
+    {
+     "rating": 4,
+     "text": "Comfortable for long sessions and battery lasts a week."
+    },
+    {
+     "rating": 4,
+     "text": "Sound is balanced. Mic quality is average on calls."
+    }
+   ]
+  },
+  {
+   "id": "H02",
+   "category": "headphones",
+   "brand": "Sonik",
+   "title": "Sonik Buds Air",
+   "specs": {
+    "form_factor": "in-ear",
+    "wireless": true,
+    "anc": true,
+    "battery_hours": 28,
+    "driver_mm": 11,
+    "microphone": true,
+    "multipoint": false
+   },
+   "description": "[Demo record] True wireless earbuds.",
+   "listings": [
+    {
+     "seller": "MockElectronics",
+     "price": 3499,
+     "rating": 4.0,
+     "review_count": 8700,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       3980
+      ],
+      [
+       75,
+       3940
+      ],
+      [
+       60,
+       3870
+      ],
+      [
+       45,
+       3860
+      ],
+      [
+       30,
+       3710
+      ],
+      [
+       21,
+       3710
+      ],
+      [
+       14,
+       3590
+      ],
+      [
+       7,
+       3550
+      ],
+      [
+       0,
+       3500
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Good sound and compact case."
+    },
+    {
+     "rating": 3,
+     "text": "Left bud sometimes disconnects."
+    },
+    {
+     "rating": 3,
+     "text": "Connection drops now and then."
+    }
+   ]
+  },
+  {
+   "id": "H03",
+   "category": "headphones",
+   "brand": "Lumina",
+   "title": "Lumina Studio 50",
+   "specs": {
+    "form_factor": "over-ear",
+    "wireless": false,
+    "anc": false,
+    "battery_hours": 0,
+    "driver_mm": 50,
+    "microphone": false,
+    "multipoint": false
+   },
+   "description": "[Demo record] Wired reference headphones.",
+   "listings": [
+    {
+     "seller": "DemoMart",
+     "price": 5999,
+     "rating": 4.6,
+     "review_count": 410,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       5990
+      ],
+      [
+       75,
+       6090
+      ],
+      [
+       60,
+       6090
+      ],
+      [
+       45,
+       5890
+      ],
+      [
+       30,
+       6030
+      ],
+      [
+       21,
+       6010
+      ],
+      [
+       14,
+       5910
+      ],
+      [
+       7,
+       6010
+      ],
+      [
+       0,
+       6000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Superb sound quality and very comfortable."
+    },
+    {
+     "rating": 5,
+     "text": "Detailed audio, great for editing."
+    },
+    {
+     "rating": 4,
+     "text": "No microphone, wired only."
+    }
+   ]
+  },
+  {
+   "id": "H04",
+   "category": "headphones",
+   "brand": "Orbit",
+   "title": "Orbit Bass 450",
+   "specs": {
+    "form_factor": "on-ear",
+    "wireless": true,
+    "anc": false,
+    "battery_hours": 35,
+    "driver_mm": 32,
+    "microphone": true,
+    "multipoint": false
+   },
+   "description": "[Demo record] Budget wireless on-ear.",
+   "listings": [
+    {
+     "seller": "SampleBazaar",
+     "price": 1999,
+     "rating": 3.9,
+     "review_count": 12000,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       1970
+      ],
+      [
+       75,
+       1990
+      ],
+      [
+       60,
+       1970
+      ],
+      [
+       45,
+       1980
+      ],
+      [
+       30,
+       1980
+      ],
+      [
+       21,
+       1990
+      ],
+      [
+       14,
+       2000
+      ],
+      [
+       7,
+       1980
+      ],
+      [
+       0,
+       2000
+      ]
+     ]
+    },
+    {
+     "seller": "TestKart",
+     "price": 2199,
+     "rating": 3.9,
+     "review_count": 12000,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       2240
+      ],
+      [
+       75,
+       2220
+      ],
+      [
+       60,
+       2200
+      ],
+      [
+       45,
+       2210
+      ],
+      [
+       30,
+       2200
+      ],
+      [
+       21,
+       2230
+      ],
+      [
+       14,
+       2170
+      ],
+      [
+       7,
+       2230
+      ],
+      [
+       0,
+       2200
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Strong bass and good battery."
+    },
+    {
+     "rating": 2,
+     "text": "Build feels cheap and the hinge cracked."
+    },
+    {
+     "rating": 4,
+     "text": "Good value."
+    }
+   ]
+  },
+  {
+   "id": "H05",
+   "category": "headphones",
+   "brand": "Aurelia",
+   "title": "Aurelia Quiet Pro",
+   "specs": {
+    "form_factor": "over-ear",
+    "wireless": true,
+    "anc": true,
+    "battery_hours": 55,
+    "driver_mm": 40,
+    "microphone": true,
+    "multipoint": true
+   },
+   "description": "[Demo record] Premium ANC headphones.",
+   "listings": [
+    {
+     "seller": "TestKart",
+     "price": 14999,
+     "rating": 4.7,
+     "review_count": 560,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       14790
+      ],
+      [
+       75,
+       14790
+      ],
+      [
+       60,
+       15030
+      ],
+      [
+       45,
+       14880
+      ],
+      [
+       30,
+       15060
+      ],
+      [
+       21,
+       15120
+      ],
+      [
+       14,
+       14840
+      ],
+      [
+       7,
+       15070
+      ],
+      [
+       0,
+       15000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Outstanding noise cancellation and comfort."
+    },
+    {
+     "rating": 5,
+     "text": "Battery life is incredible and calls are clear."
+    },
+    {
+     "rating": 4,
+     "text": "Expensive but excellent."
+    }
+   ]
+  },
+  {
+   "id": "H06",
+   "category": "headphones",
+   "brand": "Vertex",
+   "title": "Vertex Game Pulse",
+   "specs": {
+    "form_factor": "over-ear",
+    "wireless": false,
+    "anc": false,
+    "battery_hours": 0,
+    "driver_mm": 53,
+    "microphone": true,
+    "multipoint": false
+   },
+   "description": "[Demo record] Wired gaming headset; no review data in the sample set.",
+   "listings": [
+    {
+     "seller": "MockElectronics",
+     "price": 2799,
+     "rating": null,
+     "review_count": null,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       2800
+      ],
+      [
+       75,
+       2770
+      ],
+      [
+       60,
+       2840
+      ],
+      [
+       45,
+       2750
+      ],
+      [
+       30,
+       2810
+      ],
+      [
+       21,
+       2830
+      ],
+      [
+       14,
+       2750
+      ],
+      [
+       7,
+       2780
+      ],
+      [
+       0,
+       2800
+      ]
+     ]
+    }
+   ],
+   "reviews": []
+  },
+  {
+   "id": "M01",
+   "category": "monitor",
+   "brand": "Lumina",
+   "title": "Lumina View 27Q",
+   "specs": {
+    "size": 27,
+    "resolution": "QHD",
+    "refresh_rate": "165Hz",
+    "panel": "IPS",
+    "response_ms": 1,
+    "height_adjustable": true,
+    "usb_c": true,
+    "srgb_pct": 99
+   },
+   "description": "[Demo record] 27-inch QHD all-rounder.",
+   "listings": [
+    {
+     "seller": "DemoMart",
+     "price": 22999,
+     "rating": 4.5,
+     "review_count": 720,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       26330
+      ],
+      [
+       75,
+       25620
+      ],
+      [
+       60,
+       25610
+      ],
+      [
+       45,
+       25050
+      ],
+      [
+       30,
+       24550
+      ],
+      [
+       21,
+       23800
+      ],
+      [
+       14,
+       23450
+      ],
+      [
+       7,
+       23720
+      ],
+      [
+       0,
+       23000
+      ]
+     ]
+    },
+    {
+     "seller": "SampleBazaar",
+     "price": 23999,
+     "rating": 4.5,
+     "review_count": 720,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       27710
+      ],
+      [
+       75,
+       26980
+      ],
+      [
+       60,
+       26810
+      ],
+      [
+       45,
+       26170
+      ],
+      [
+       30,
+       25370
+      ],
+      [
+       21,
+       24940
+      ],
+      [
+       14,
+       24670
+      ],
+      [
+       7,
+       24760
+      ],
+      [
+       0,
+       24000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Sharp display and accurate colours, great for coding."
+    },
+    {
+     "rating": 4,
+     "text": "Smooth refresh rate for gaming. Speakers are weak."
+    },
+    {
+     "rating": 5,
+     "text": "Excellent value QHD monitor."
+    }
+   ]
+  },
+  {
+   "id": "M02",
+   "category": "monitor",
+   "brand": "Novatek",
+   "title": "Novatek Frame 24F",
+   "specs": {
+    "size": 24,
+    "resolution": "FHD",
+    "refresh_rate": "100Hz",
+    "panel": "IPS",
+    "response_ms": 4,
+    "height_adjustable": false,
+    "usb_c": false,
+    "srgb_pct": 95
+   },
+   "description": "[Demo record] Budget office monitor.",
+   "listings": [
+    {
+     "seller": "SampleBazaar",
+     "price": 8499,
+     "rating": 4.2,
+     "review_count": 4100,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       9810
+      ],
+      [
+       75,
+       9450
+      ],
+      [
+       60,
+       9310
+      ],
+      [
+       45,
+       9120
+      ],
+      [
+       30,
+       9180
+      ],
+      [
+       21,
+       9060
+      ],
+      [
+       14,
+       8770
+      ],
+      [
+       7,
+       8680
+      ],
+      [
+       0,
+       8500
+      ]
+     ]
+    },
+    {
+     "seller": "TestKart",
+     "price": 8999,
+     "rating": 4.2,
+     "review_count": 4100,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       10150
+      ],
+      [
+       75,
+       10240
+      ],
+      [
+       60,
+       10060
+      ],
+      [
+       45,
+       9940
+      ],
+      [
+       30,
+       9730
+      ],
+      [
+       21,
+       9600
+      ],
+      [
+       14,
+       9160
+      ],
+      [
+       7,
+       9230
+      ],
+      [
+       0,
+       9000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Good value for office work."
+    },
+    {
+     "rating": 3,
+     "text": "Stand is flimsy."
+    },
+    {
+     "rating": 4,
+     "text": "Colours are good for the price."
+    }
+   ]
+  },
+  {
+   "id": "M03",
+   "category": "monitor",
+   "brand": "Kestrel",
+   "title": "Kestrel Rapid 27G",
+   "specs": {
+    "size": 27,
+    "resolution": "FHD",
+    "refresh_rate": "240Hz",
+    "panel": "VA",
+    "response_ms": 1,
+    "height_adjustable": false,
+    "usb_c": false
+   },
+   "description": "[Demo record] High refresh gaming panel; sRGB coverage not stated.",
+   "listings": [
+    {
+     "seller": "TestKart",
+     "price": 16999,
+     "rating": 4.0,
+     "review_count": 380,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       17170
+      ],
+      [
+       75,
+       16940
+      ],
+      [
+       60,
+       17100
+      ],
+      [
+       45,
+       17140
+      ],
+      [
+       30,
+       16840
+      ],
+      [
+       21,
+       16790
+      ],
+      [
+       14,
+       17120
+      ],
+      [
+       7,
+       16930
+      ],
+      [
+       0,
+       17000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 4,
+     "text": "Very smooth for gaming."
+    },
+    {
+     "rating": 2,
+     "text": "Noticeable smearing in dark scenes."
+    },
+    {
+     "rating": 3,
+     "text": "Stand is flimsy."
+    }
+   ]
+  },
+  {
+   "id": "M04",
+   "category": "monitor",
+   "brand": "Aurelia",
+   "title": "Aurelia Canvas 32U",
+   "specs": {
+    "size": 32,
+    "resolution": "4K",
+    "refresh_rate": "60Hz",
+    "panel": "IPS",
+    "response_ms": 5,
+    "height_adjustable": true,
+    "usb_c": true,
+    "srgb_pct": 99
+   },
+   "description": "[Demo record] 4K productivity display.",
+   "listings": [
+    {
+     "seller": "MockElectronics",
+     "price": 31999,
+     "rating": 4.6,
+     "review_count": 210,
+     "availability": "in_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       36890
+      ],
+      [
+       75,
+       35600
+      ],
+      [
+       60,
+       35720
+      ],
+      [
+       45,
+       34750
+      ],
+      [
+       30,
+       34010
+      ],
+      [
+       21,
+       34020
+      ],
+      [
+       14,
+       32810
+      ],
+      [
+       7,
+       32010
+      ],
+      [
+       0,
+       32000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Superb text clarity and colour accuracy."
+    },
+    {
+     "rating": 5,
+     "text": "USB-C single cable setup is great."
+    },
+    {
+     "rating": 4,
+     "text": "Only 60Hz."
+    }
+   ]
+  },
+  {
+   "id": "M05",
+   "category": "monitor",
+   "brand": "Vertex",
+   "title": "Vertex Arc 34W",
+   "specs": {
+    "size": 34,
+    "resolution": "3440x1440",
+    "refresh_rate": "144Hz",
+    "panel": "VA",
+    "response_ms": 1,
+    "height_adjustable": true,
+    "usb_c": false,
+    "srgb_pct": 90
+   },
+   "description": "[Demo record] 34-inch curved ultrawide.",
+   "listings": [
+    {
+     "seller": "DemoMart",
+     "price": 35999,
+     "rating": 4.3,
+     "review_count": 150,
+     "availability": "out_of_stock",
+     "warranty_months": 12,
+     "age_days": 0,
+     "history": [
+      [
+       90,
+       40910
+      ],
+      [
+       75,
+       40120
+      ],
+      [
+       60,
+       39220
+      ],
+      [
+       45,
+       39500
+      ],
+      [
+       30,
+       38330
+      ],
+      [
+       21,
+       37900
+      ],
+      [
+       14,
+       37490
+      ],
+      [
+       7,
+       37070
+      ],
+      [
+       0,
+       36000
+      ]
+     ]
+    }
+   ],
+   "reviews": [
+    {
+     "rating": 5,
+     "text": "Immersive ultrawide for multitasking."
+    },
+    {
+     "rating": 3,
+     "text": "Some smearing in dark scenes."
+    }
+   ]
+  }
+ ]
+}

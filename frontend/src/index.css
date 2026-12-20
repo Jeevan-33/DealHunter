@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+/* Light navy-and-green theme. The pages use the ink / slate / violet scales, so
+   redefining those scales here re-skins every screen consistently. */
+@theme {
+  --font-sans: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+
+  --color-navy: #223340;
+  --color-navy-light: #324a5c;
+  --color-leaf: #8bc34a;
+
+  /* surfaces */
+  --color-ink-950: #f4f6f7;
+  --color-ink-900: #ffffff;
+  --color-ink-800: #ffffff;
+  --color-ink-700: #edf0f2;
+  --color-ink-600: #dbe1e5;
+
+  /* text: low numbers are the strongest */
+  --color-slate-100: #1c2b36;
+  --color-slate-200: #223340;
+  --color-slate-300: #3b4d5a;
+  --color-slate-400: #56646f;
+  --color-slate-500: #66737d;
+  --color-slate-600: #c3ccd2;
+
+  /* accent (green) */
+  --color-violet-200: #38591c;
+  --color-violet-300: #4a7425;
+  --color-violet-400: #6d9a3f;
+  --color-violet-500: #6d9a3f;
+  --color-violet-600: #557f2c;
+
+  /* status text readable on white */
+  --color-amber-200: #7c4a03;
+  --color-amber-300: #92580a;
+  --color-rose-200: #9f1239;
+  --color-rose-300: #be123c;
+  --color-rose-900: #fda4af;
+  --color-rose-950: #ffe4e6;
+  --color-emerald-300: #047857;
+}
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+
+body {
+  min-height: 100vh;
+  background: var(--color-ink-950);
+  color: var(--color-slate-200);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@utility card {
+  border: 1px solid var(--color-ink-600);
+  background: var(--color-ink-800);
+  border-radius: 1.25rem;
+  box-shadow: 0 6px 24px rgb(34 51 64 / 0.06);
+}
+
+@utility glass {
+  border: 1px solid var(--color-ink-600);
+  background: rgb(255 255 255 / 0.94);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgb(34 51 64 / 0.12);
+}
+
+@utility field {
+  width: 100%;
+  border: 1px solid var(--color-ink-600);
+  background: var(--color-ink-900);
+  border-radius: 0.85rem;
+  padding: 0.7rem 0.95rem;
+  font-size: 0.9rem;
+  &:focus { outline: 2px solid var(--color-violet-500); outline-offset: 1px; }
+}
+
+@utility accent-text {
+  background: linear-gradient(90deg, #6d9a3f, #9ccc65);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+button, a { transition: background-color 0.15s, border-color 0.15s, color 0.15s, transform 0.15s; }
+button:not(:disabled), label[class*="cursor-pointer"] { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--color-violet-500); outline-offset: 2px; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.35s ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}

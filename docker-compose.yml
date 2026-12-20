@@ -1,0 +1,25 @@
+# Optional services. The app runs without Docker (SQLite + in-memory cache).
+#   docker compose up -d postgres
+#   docker compose --profile cache up -d
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: dealhunter
+      POSTGRES_PASSWORD: dealhunter # local development only
+      POSTGRES_DB: dealhunter
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dealhunter"]
+      interval: 5s
+      retries: 10
+  redis:
+    image: redis:7-alpine
+    profiles: ["cache"]
+    ports:
+      - "127.0.0.1:6379:6379"
+volumes:
+  pgdata:
